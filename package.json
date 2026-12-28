@@ -3,6 +3,10 @@
   "version": "1.7.0",
   "description": "GitHub Action to automatically enable auto-merge on open Dependabot PRs",
   "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/dependabot-auto-merge.git"
+  },
   "scripts": {
     "build": "ncc build src/index.js -o dist",
     "lint": "eslint src/",
