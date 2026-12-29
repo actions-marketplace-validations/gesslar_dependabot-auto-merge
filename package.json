@@ -1,13 +1,18 @@
 {
   "name": "dependabot-auto-merge",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "GitHub Action to automatically enable auto-merge on open Dependabot PRs",
   "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gesslar/dependabot-auto-merge.git"
+  },
   "scripts": {
     "build": "ncc build src/index.js -o dist",
     "lint": "eslint src/",
     "lint:fix": "eslint src/ --fix",
-    "update": "npx npm-check-updates -u && npm install",
+    "check": "npx -y npm-check-updates",
+    "update": "npx -y npm-check-updates -u && npm install",
     "version": "npm run build && git add dist",
     "patch": "npm version patch",
     "minor": "npm version minor",
@@ -30,8 +35,8 @@
     "@actions/github": "^9.1.1"
   },
   "devDependencies": {
-    "@gesslar/uglier": "^2.4.1",
-    "@vercel/ncc": "^0.45.0",
-    "eslint": "^10.9.1"
+    "@gesslar/uglier": "^2.4.2",
+    "@vercel/ncc": "^0.45.1",
+    "eslint": "^10.17.0"
   }
 }
